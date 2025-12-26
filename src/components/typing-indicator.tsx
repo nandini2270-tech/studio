@@ -1,0 +1,9 @@
+export function TypingIndicator() {
+  return (
+    <div className="flex items-center justify-center gap-1.5 p-1">
+      <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-current [animation-delay:-0.3s]" />
+      <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-current [animation-delay:-0.15s]" />
+      <span className="h-1.5 w-1.5 animate-bounce rounded-full bg-current" />
+    </div>
+  );
+}
